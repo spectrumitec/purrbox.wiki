@@ -9,8 +9,8 @@ Placeholder
 ### Initial Install
 ### Server Configuration
 ## Functional Usage
-### Project Creation
-### Adding, Cloning, Rename Sites
-### Site Mapping
-### Project Files
-### DNS Mapping
+### 1. Project Creation
+### 2. Adding, Cloning, Rename Sites
+### 3. Site Mapping
+### 4. Project Files
+### 5. DNS Mapping
