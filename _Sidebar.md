@@ -3,8 +3,7 @@ Placeholder
 # [[Home|Home]]
 ## Architecture
 ### [[Folder-Structure|Folder Structure ]]
-### [[General-Server|General Server]]
-### Environments
+### [[Environments|Environments]]
 ## Installation
 ### Initial Install
 ### Server Configuration
