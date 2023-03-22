@@ -1,9 +1,9 @@
-<p>The server file and folder structure is intended to help organize the system</p><br />
+<p>The server folder structure is intended to help organize the system for easier management. The layout is as follows:</p><br />
 
 <pre>
 root folder
   &#9500; node_modules              Node modules installed during installation
-  &#9500; server                    Main server folder
+  &#9500; server                    Main server folder contains UI source, classes, default files and SSL cert
   &#9474;   &#9500; class                 System classes
   &#9474;   &#9500; conf                  Configuration location for system classes (created on first server start from JWT config creation)
   &#9474;   &#9500; default_errors        Location of system default 404 and 500 error pages
