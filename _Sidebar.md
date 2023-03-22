@@ -1,5 +1,5 @@
-Home<br />
-Architecture
-* Server
-* Environments
-Installation
+# Home
+## Architecture
+### * Server
+### * Environments
+## Installation
