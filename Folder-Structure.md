@@ -1,3 +1,5 @@
+Placeholder
+
 <p>The server folder structure is intended to help organize the system for easier management. The layout is as follows:</p><br />
 
 <pre>
