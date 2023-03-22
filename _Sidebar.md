@@ -1,5 +1,5 @@
 # [[Home|Home]]
 ## Architecture
-### * [[Server-Architecture|Server Architecture]]
+### * [[General-Server|General Server]]
 ### * Environments
 ## Installation
