@@ -11,6 +11,33 @@ Also, before beginning, you may want to plan out how you intend to move project 
 ## Project Control Buttons
 
 On the left pane at the top are four buttons:
+1. New Project       Simply select to create a new project
+2. New Template      Select an existing project that you would like to export as a template for use in new projects
+3. Refresh Projects  Simply queries the web source folder and refreshes the UI project list
+4. Delete Project    Select a project and choose delete button to remove
 
+**NOTE:** Templates are potentially viable for uses where you want to create a fully functional static website, application or base code that would be used for developing new application. The templates get exported to a 'web_templates' directory in the server root path which can be pushed to GitHub repository. See templates management for more details.
 
 ## Create Project
+To start, once logged into the UI, select the 'New Project' button.
+
+![wiki_new_project_crop](https://user-images.githubusercontent.com/106497543/227069981-87677fb0-890f-4d34-a3fe-650ca68b1e5a.png)
+
+Enter in the project name but use alphanumeric names. You can use underscores or dashes. Enter description and click 'Create'
+
+![wiki_new_project_create_crop](https://user-images.githubusercontent.com/106497543/227070592-959938cf-9543-4b0d-a4c3-fce271f7019d.png)
+
+Once created, you project will show up in the left tree
+
+![wiki_new_project_added](https://user-images.githubusercontent.com/106497543/227070478-2dddb74a-2bad-47b6-99c4-83e27a57014e.png)
+
+## Project Settings
+
+Once your project is created, you can select it in the side navigation and will expand to allow you to manage aspects of your project's configuration. The main project selection has the following settings:
+* Project settings allowing you to modify a description
+* Enable / Disable is used for turning off DNS mapping to your project on the server
+* Website preview is a vhost path under the Dev management UI path for testing your sites under development, site copies, etc.
+* DNS FQDN mappings will display all FQDN mappings related to any environment. When clicking on them, it will resolve to your network DNS settings and resolve to whichever servers you have them setup to resolve to. Your server might be configured as a 'dev' environment so keep in mind when clicking these links you will open whatever is setup for DNS FQDN or if you have overridden your workstation to use a host file instead of DNS.
+
+![wiki_new_project_settings](https://user-images.githubusercontent.com/106497543/227070684-8460bbd3-829e-402e-a26e-693512ee74a5.png)
+
